@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 4px;
+    width: 100%;
+    background-color: #e9ecef;
+    align-items: center;
+    position: sticky;
+    inset: 0;
+}
+.logo{
+    font-weight: 900;
+    font-size: 2rem;
+    margin-left: 5%;
+    border: 2px solid rgba(128, 128, 128, 0.13);
+}
+.menus{
+    margin-right:5%;
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    align-items: center;
+}
+.menus span{
+    text-decoration: underline;
+    color: blue;
+    font-weight: 600;
+}
+.menus a{
+    text-decoration: none;
+    color: black;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    border: 1px solid rgba(128, 128, 128, 0.354);
+    padding: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+.menus a:hover{
+    background-color: gray;
+    color: white;
+}
+.hero{
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.quote{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ width: 50%;
+ background-color: #e9ecef0c;
+  border: 2px solid rgba(128, 128, 128, 0.13);
+}
+.banner{
+    overflow: hidden;
+    width: 50%;
+    border: 2px solid rgba(128, 128, 128, 0.13);
+}
+.banner img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+.txt{
+    font-size: 3em;
+    font-weight: 600;
+}
+.search{
+    width: 100%;
+    flex-direction: row;
+    gap: 2px;
+    display: flex;
+    align-items: center;
+    padding-left: 2rem;
+    background-color: #dee2e6;
+    overflow: hidden;
+}
+.search input{
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px;
+    outline: none;
+    border: none;
+    background-color: transparent;
+    font-size: 1rem;
+    object-fit: contain;
+    font-weight: 500;
+}
+.products{
+    width: 100%;
+    height: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.gadgets{
+    width: 100%;
+    padding: 14px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    width: 20%;
+    height: 45vh;
+    box-shadow: 2px 2px 10px 5px rgba(128, 128, 128, 0.125);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+}
+.prd_img{
+    overflow: hidden;
+    width: 80%;
+    height: 20vh;
+    margin-top: 50px;
+}
+.prd_img img{
+    height: 100%;
+    width: 100%;
+    transition-duration: 0.4s;
+    object-fit: contain;
+}
+.prd_img img:hover{
+    transform: rotate(-5deg);
+    cursor: pointer;
+}
+
+.prd_deatils{
+    margin-top: 20px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 10vh;
+}
+.price{
+    width: 100%;
+    padding-left: 15px;
+    font-weight: 700;
+}
+.btns{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding-left: 15px;
+    margin-top: 15px;
+    padding-right: 15px;
+}
+.add_btn{
+    background-color: black;
+    color:  white;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    transition-duration: 0.4s;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.add_btn:hover{
+    background-color: white;
+    border: 2px  solid gray;
+    color: black;
+}
+.buy_btn{
+    background-color: rgb(83, 83, 3);
+    color:  white;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    transition-duration: 0.4s;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.buy_btn:hover{
+    background-color: transparent;
+    color: black;
+    border: 2px solid gray;
+
+}
+footer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 15px;
+    background-color: #adb5bd3e;
+}
